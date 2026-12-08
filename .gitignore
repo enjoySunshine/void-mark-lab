@@ -1,0 +1,6 @@
+node_modules/
+coverage/
+jsr.json
+.env
+.env.*
+
